@@ -127,7 +127,7 @@ jobs:
       ACTOR: ${{ github.actor }}
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
 
       - name: Set up JDK ${{ inputs.java-version }}
         uses: actions/setup-java@v6.1.0
